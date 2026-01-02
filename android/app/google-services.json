@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "855701385630",
+    "project_id": "invoiceproplus-83d54",
+    "storage_bucket": "invoiceproplus-83d54.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:855701385630:android:009d76862476fc7484e68f",
+        "android_client_info": {
+          "package_name": "com.example.invoice_pro_plus"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBiO7CPU8nzdr0hzSdIPsqR1PKqnsbTp-M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
