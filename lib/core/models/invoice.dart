@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 import 'package:hive/hive.dart';
 import 'package:invoice_pro_plus/core/models/payment.dart'; // Import payment.dart
 import 'client.dart';
-import 'item.dart';
+
 
 part 'invoice.g.dart';
 

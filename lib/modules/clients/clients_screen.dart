@@ -14,7 +14,6 @@ import '../../../providers/client_provider.dart';
 import '../../../providers/invoice_provider.dart';
 import '../../../core/widgets/common/custom_appbar.dart';
 import '../../../core/widgets/common/custom_textfield.dart';
-import '../../../core/widgets/common/empty_state.dart';
 
 class ClientsScreen extends StatefulWidget {
   @override
